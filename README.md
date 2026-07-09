@@ -68,7 +68,7 @@ Implementing an HTTP server from scratch to understand sockets, request parsing,
 |:--------|:------------|
 | [**LanSHA**](https://github.com/Knovengel-Nova/LanSHA) | LAN file sharing application with automatic device discovery and reliable  and secure file transfer. |
 | [**HTTP Server**](https://github.com/Knovengel-Nova/C-HTTP-Server) | HTTP server written in C to understand web servers from first principles. |
-| [**Disk Scheduling Visualizer**](https://github.com/Knovengel-Nova/Disk-Scheduling-Algorithms) | Interactive Java application for visualizing and comparing classic disk scheduling algorithms with real-time seek sequence animations and performance metrics. |
+| [**Disk Scheduling Visualizer**](https://github.com/Knovengel-Nova/DiskSchedulingSimulation) | Interactive Java application for visualizing and comparing classic disk scheduling algorithms with real-time seek sequence animations and performance metrics. |
 
 ---
 
