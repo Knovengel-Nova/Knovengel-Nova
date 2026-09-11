@@ -31,7 +31,7 @@ My goal is to build software that is technically sound, thoughtfully designed, a
 
 ## Current Focus
 
-### [**LanSHA**](https://github.com/Knovengel-Nova/LanSHA) *(Active Development)* 
+### [**LanSHA**](https://github.com/Knovengel-Nova/LanSHA) 
 
 LAN file sharing software focused on peer discovery and reliable file transfer using custom networking protocols.
 
@@ -41,7 +41,7 @@ LAN file sharing software focused on peer discovery and reliable file transfer u
 
 ---
 
-### [**HTTP Server in C**](https://github.com/Knovengel-Nova/C-HTTP-Server) *(Active Development)*
+### [**HTTP Server in C**](https://github.com/Knovengel-Nova/HTTP-Server) *(Active Development)*
 
 Implementing an HTTP server from scratch to understand sockets, request parsing, routing, response generation, and server architecture.
 
@@ -67,7 +67,7 @@ Implementing an HTTP server from scratch to understand sockets, request parsing,
 | Project | Description |
 |:--------|:------------|
 | [**LanSHA**](https://github.com/Knovengel-Nova/LanSHA) | LAN file sharing application with automatic device discovery and reliable  and secure file transfer. |
-| [**HTTP Server**](https://github.com/Knovengel-Nova/C-HTTP-Server) | HTTP server written in C to understand web servers from first principles. |
+| [**HTTP Server**](https://github.com/Knovengel-Nova/HTTP-Server) | HTTP server written in C to understand web servers from first principles. |
 | [**Disk Scheduling Visualizer**](https://github.com/Knovengel-Nova/DiskSchedulingSimulation) | Interactive Java application for visualizing and comparing classic disk scheduling algorithms with real-time seek sequence animations and performance metrics. |
 
 ---
